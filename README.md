@@ -12,7 +12,11 @@ Ce projet déploie un conteneur MongoDB sécurisé avec initialisation automatiq
 ## Script de Viabilité
 Exécutez `./check-status.sh` pour vérifier la conformité (Non-root & Accès DB).
 
-## Preuves de fonctionnement (Livrables)
+## Docker Hub
+Lien : [xelea/mongo-blog](https://hub.docker.com/r/xelea/mongo-blog)
+Tag : 1.0.0
+
+## Preuves de fonctionnement
 
 ### 1. Succès du script de viabilité
 ![Succès](./images/capture1.png)
@@ -26,7 +30,3 @@ Test d'insertion invalide (vues en string) :
 
 ### 4. Contenu de la collection posts (Articles de test)
 ![Find posts](./images/capture4.png)
-
-## Docker Hub
-Lien : [xelea/mongo-blog](https://hub.docker.com/r/xelea/mongo-blog)
-Tag : 1.0.0
